@@ -1963,15 +1963,12 @@
      guess what the site is called, and the gloss is the whole positioning. */
   .about .th-lede { margin-bottom: 26px; }
   .ab-etym { border-left: 2px solid var(--accent); padding: 2px 0 2px 18px;
-    margin: 0 0 20px; max-width: 70ch; }
+    margin: 0 0 46px; max-width: 70ch; }
   .ab-etym-top { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
   .ab-etym-w { font-size: 19px; font-weight: 700; letter-spacing: 0.02em; color: var(--text); }
   .ab-etym-p { font-size: 10.5px; letter-spacing: 0.14em; color: var(--text-faint);
     text-transform: uppercase; }
   .ab-etym-d { margin: 7px 0 0; font-size: 14px; line-height: 1.7; color: var(--text-dim); }
-  .ab-etym-note { max-width: 70ch; margin: 0 0 44px; font-size: 13px; line-height: 1.75;
-    color: var(--text-faint); }
-  .ab-etym-note em { font-style: normal; color: var(--text-dim); }
 
   .ab-grid { display: grid; grid-template-columns: minmax(0,1fr) 260px; gap: 54px;
     margin-top: 46px; padding-top: 34px; border-top: 1px solid var(--line); align-items: start; }
@@ -1996,11 +1993,10 @@
   .ab-founder-copy { min-width: 0; }
   .ab-name { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
   .ab-role { font-size: 11.5px; letter-spacing: 0.03em; color: var(--text-faint); margin-top: 5px; }
-  /* Marked clearly so it cannot be mistaken for a written biography. */
-  .ab-placeholder { margin-top: 16px; padding: 14px 16px; border: 1px dashed rgba(232,197,131,0.45);
-    background: rgba(232,197,131,0.05); }
-  .ab-placeholder b { display: block; font-size: 10.5px; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 8px; }
-  .ab-placeholder p { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--text-faint); }
+  .ab-bio { margin-top: 15px; font-size: 13.5px; line-height: 1.75; color: var(--text-dim); }
+  .ab-bio p { margin: 0 0 13px; }
+  .ab-bio p:last-child { margin-bottom: 0; }
+  .ab-bio b { color: var(--text); font-weight: 700; }
 
   .ab-side { border: 1px solid var(--line); padding: 0; position: sticky; top: 112px; }
   .ab-side-h { font-size: 9.5px; letter-spacing: 0.13em; color: var(--text-faint);
@@ -2256,7 +2252,7 @@
   // Build tag -- bump on every index.html change. GitHub Pages caches HTML for
   // 10 min, so returning visitors can get stuck on an old UI; this checks for a
   // newer build in the background and reloads once (cache-busted) when found.
-  const BUILD_ID = "2026-11-16-domain";
+  const BUILD_ID = "2026-12-01-bio";
   (function checkForUpdate() {
     if (/[?&]v=/.test(location.search)) return;  // this load is already cache-busted
     fetch("index.html", { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(html => {
@@ -4287,18 +4283,6 @@
 
   function renderAboutView() {
     const L = DATA.lag_study || {}, fd = L.filed_date || {};
-    /* Why the name changed, stated with the number it was changed over. Read
-       from lag_study so the explanation cannot drift from the finding it cites. */
-    const gap = typeof fd.mean === "number" ? fd.mean : null;
-    const renameNote =
-      `This project was called <em>Legislative Alpha</em> until November 2026. The name was ` +
-      `changed because it promised something the data does not support: measured from the ` +
-      `filing date — the first price a follower could actually pay — the average ` +
-      `disclosed congressional purchase has ` +
-      (gap != null && gap < 0
-        ? `trailed the S&amp;P&nbsp;500 by ${Math.abs(gap).toFixed(2)} percentage points`
-        : `not reliably beaten the S&amp;P&nbsp;500`) +
-      `. A lookout promises nothing except that someone is watching.`;
     const row = (k, v) => `<div class="ab-row"><i>${k}</i><b>${v}</b></div>`;
     return `<section class="data-section about">
       <h1 class="th-h1">An independent record of what Congress trades.</h1>
@@ -4313,7 +4297,6 @@
         </div>
         <p class="ab-etym-d">The lookout. The one posted to watch, and to report what they see.</p>
       </div>
-      <p class="ab-etym-note">${renameNote}</p>
 
       <div class="ab-grid">
         <div class="ab-main">
@@ -4324,11 +4307,14 @@
             <div class="ab-founder-copy">
               <div class="ab-name">${esc(OWNER)}</div>
               <div class="ab-role">Founder &middot; builds and maintains the project</div>
-              <div class="ab-placeholder">
-                <b>[ BIOGRAPHY &mdash; PLACEHOLDER ]</b>
-                <p>This block is intentionally unwritten. Everything else on this page is drawn from
-                what the project verifiably does; a person's background is not something to infer.
-                ${esc(OWNER.split(" ")[0])}'s own words go here.</p>
+              <div class="ab-bio">
+                <p>Alessandro is a student at Florida State University. He watched his friends get
+                into investing the way most people do now &mdash; TikTok tips, meme stocks, and
+                headlines about members of Congress beating the market &mdash; and wanted to know
+                whether the headlines were true. So he started pulling the public filings himself.</p>
+                <p>That side project became Vedetta. It tracks what lawmakers and corporate insiders
+                buy and sell, then checks how those trades actually did.
+                <b>Most of them don't beat an index fund.</b></p>
               </div>
             </div>
           </div>
