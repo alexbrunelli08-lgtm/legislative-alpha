@@ -2252,7 +2252,7 @@
   // Build tag -- bump on every index.html change. GitHub Pages caches HTML for
   // 10 min, so returning visitors can get stuck on an old UI; this checks for a
   // newer build in the background and reloads once (cache-busted) when found.
-  const BUILD_ID = "2026-12-01-bio";
+  const BUILD_ID = "2026-12-01-about";
   (function checkForUpdate() {
     if (/[?&]v=/.test(location.search)) return;  // this load is already cache-busted
     fetch("index.html", { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(html => {
@@ -4308,22 +4308,22 @@
               <div class="ab-name">${esc(OWNER)}</div>
               <div class="ab-role">Founder &middot; builds and maintains the project</div>
               <div class="ab-bio">
-                <p>Alessandro is a student at Florida State University. He watched his friends get
-                into investing the way most people do now &mdash; TikTok tips, meme stocks, and
-                headlines about members of Congress beating the market &mdash; and wanted to know
-                whether the headlines were true. So he started pulling the public filings himself.</p>
-                <p>That side project became Vedetta. It tracks what lawmakers and corporate insiders
-                buy and sell, then checks how those trades actually did.
+                <p>Alessandro went to Florida State University. His friends there got into
+                investing the way a lot of people do now: TikTok tips, meme stocks, headlines
+                about members of Congress beating the market. He wanted to know if any of that
+                held up, so he started reading the filings himself.</p>
+                <p>He built Vedetta after he graduated. It tracks what lawmakers and company
+                insiders buy and sell, then checks how those trades actually did.
                 <b>Most of them don't beat an index fund.</b></p>
               </div>
             </div>
           </div>
 
           <h2 class="ab-h2">Why it exists</h2>
-          <p>Most of the public argument about congressional stock trading runs on anecdote: a
-          well-timed trade, a screenshot, an assumption. Almost none of it measures the thing a
-          reader could actually have done &mdash; buy after the trade was <em>disclosed</em>, which
-          is the only moment the information exists outside the member's own head.</p>
+          <p>Most of the public argument about congressional stock trading runs on anecdote.
+          A well-timed trade, a screenshot, somebody's hunch. Almost none of it measures the thing
+          a reader could actually have done, which is buy after the trade was <em>disclosed</em>.
+          That is the first moment the information exists outside the member's own head.</p>
           <p>That gap is the whole project. Scored from the filing date rather than the trade date,
           across ${(L.n_trades || 0).toLocaleString()} priced purchases, the average congressional buy
           ${fd.mean == null ? "is measured against the index" :
@@ -4351,8 +4351,8 @@
           </ul>
 
           <h2 class="ab-h2">Contact</h2>
-          <p>Corrections are welcome and taken seriously &mdash; particularly on sourcing, method or
-          a figure that looks wrong. Raise an issue on
+          <p>Corrections are welcome and taken seriously, especially on sourcing, method, or a
+          figure that looks wrong. Raise an issue on
           <a href="https://github.com/alexbrunelli08-lgtm/legislative-alpha" target="_blank" rel="noopener">GitHub</a>,
           where the entire pipeline and this page are public.</p>
         </div>
