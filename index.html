@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>Vedetta Analytics — Congressional &amp; Insider Trading Research</title>
+<title>Vedetta Analytics &middot; Congressional &amp; Insider Trading Research</title>
 <meta name="description" content="Independent research on U.S. congressional stock trades, SEC insider filings, analyst ratings and market signals. Rebuilt every six hours. Not investment advice.">
 <link rel="canonical" href="https://vedettaanalytics.com/">
 <meta name="theme-color" content="#000000">
@@ -1056,7 +1056,7 @@
     table.data-table th, table.data-table td { padding: 9px 10px; }
   }
   /* ============================================================
-     FORWARD-DESIGN LAYER — interactivity, glow, motion, texture
+     FORWARD-DESIGN LAYER: interactivity, glow, motion, texture
      ============================================================ */
 
   /* Living background: a slow-drifting aurora + a faint terminal grid */
@@ -2169,20 +2169,20 @@
     <h2>How this works</h2>
     <div class="methodology-grid">
       <div class="methodology-item">
-        <div class="num">01 — Returns are measured twice</div>
-        <p><b>As traded</b> runs from the day a member dealt — their own experience, and a price no one else could get. <b>As disclosed</b> runs from the first close after the STOCK Act filing became public, which is the earliest a reader could have acted. Every ranking here can be switched between the two; the gap between them is the part of the move that happens inside the disclosure blackout.</p>
+        <div class="num">01 &middot; Returns are measured twice</div>
+        <p><b>As traded</b> runs from the day a member dealt. That is their own experience, and a price no one else could get. <b>As disclosed</b> runs from the first close after the STOCK Act filing became public, which is the earliest a reader could have acted. Every ranking here can be switched between the two; the gap between them is the part of the move that happens inside the disclosure blackout.</p>
       </div>
       <div class="methodology-item">
-        <div class="num">02 — Benchmarked, then shrunk</div>
+        <div class="num">02 &middot; Benchmarked, then shrunk</div>
         <p>A raw return flatters everyone in a bull market, so each buy is measured against the S&amp;P over the <em>same</em> holding period. Members are then ranked on a confidence-adjusted alpha: thin records get pulled toward the group median, so a lucky two-trade streak cannot top the board. A record needs at least three priced buys to be ranked at all.</p>
       </div>
       <div class="methodology-item">
-        <div class="num">03 — Tested against luck</div>
-        <p>Each member gets a t-statistic on one observation per <em>distinct ticker</em>, not per trade — buying the same stock ten times is one idea repeated, and pooling the trades would inflate the result. Names are flagged only at |t|&nbsp;&gt;&nbsp;2. Holding periods still overlap and all end on the same day, so read that as worth a look, not as a p-value: test forty people and roughly two clear the bar on luck alone.</p>
+        <div class="num">03 &middot; Tested against luck</div>
+        <p>Each member gets a t-statistic on one observation per <em>distinct ticker</em>, not per trade. Buying the same stock ten times is one idea repeated, and pooling the trades would inflate the result. Names are flagged only at |t|&nbsp;&gt;&nbsp;2. Holding periods still overlap and all end on the same day, so read that as worth a look, not as a p-value: test forty people and roughly two clear the bar on luck alone.</p>
       </div>
     </div>
     <div class="data-note">
-      <b>About this data.</b> Bills from the Congress.gov API; trades from Senate and House STOCK Act disclosures (Senate candidates and House paper filings are excluded). Dollar figures are <b>estimates</b> — filings report a value <em>range</em> per trade and we use the midpoint, so every "$" figure is approximate, and dollar-weighted returns inherit that error. Returns are paper returns on the disclosed side of a position: a purchase is marked to the latest close, and because filings rarely reveal exits, nothing here is a realised P&amp;L. Prices are daily closes, so an intraday fill is not modelled, and no transaction costs, taxes or slippage are deducted — a real follower would earn less than any figure shown. "Stocks that benefit" is a sector mapping, not a prediction. Click any ticker to see every disclosed trade in it and the bills that would affect it. Sector and company lists live in <b>scripts/sectors.json</b>. Refreshes every 6 hours. Not investment advice.
+      <b>About this data.</b> Bills from the Congress.gov API; trades from Senate and House STOCK Act disclosures (Senate candidates and House paper filings are excluded). Dollar figures are <b>estimates</b>. Filings report a value <em>range</em> per trade and we use the midpoint, so every "$" figure is approximate, and dollar-weighted returns inherit that error. Returns are paper returns on the disclosed side of a position: a purchase is marked to the latest close, and because filings rarely reveal exits, nothing here is a realised P&amp;L. Prices are daily closes, so an intraday fill is not modelled, and no transaction costs, taxes or slippage are deducted, so a real follower would earn less than any figure shown. "Stocks that benefit" is a sector mapping, not a prediction. Click any ticker to see every disclosed trade in it and the bills that would affect it. Sector and company lists live in <b>scripts/sectors.json</b>. Refreshes every 6 hours. Not investment advice.
     </div>
   </section>
 
@@ -2208,15 +2208,14 @@
       all costs and taxes, and may be delayed or incorrect. Past performance does not predict
       future results. Investing risks your capital.
       <button class="inline-link" data-goto="disclaimer">Read the full disclaimer</button>.</p>
-      <p class="foot-meta"><span id="footerUpdated">Data as of —</span> · No cookies, no analytics, no tracking · Market data is delayed</p>
+      <p class="foot-meta"><span id="footerUpdated">Data as of &hellip;</span> · No cookies, no analytics, no tracking · Market data is delayed</p>
     </div>
   </footer>
 </div>
 
 <div class="risk-bar" id="riskBar" role="region" aria-label="Risk notice" hidden>
   <div class="risk-inner">
-    <p><b>This is research, not advice.</b> Figures are estimates from public filings — unaudited,
-    delayed, and before any costs or taxes. Nothing here is a recommendation to buy or sell anything,
+    <p><b>This is research, not advice.</b> Figures are estimates from public filings. They are unaudited, delayed, and come before any costs or taxes. Nothing here is a recommendation to buy or sell anything,
     and investing risks your capital.
     <button class="inline-link" data-goto="disclaimer">Read the disclaimer</button></p>
     <button class="risk-ok" id="riskOk">Got it</button>
@@ -2252,7 +2251,7 @@
   // Build tag -- bump on every index.html change. GitHub Pages caches HTML for
   // 10 min, so returning visitors can get stuck on an old UI; this checks for a
   // newer build in the background and reloads once (cache-busted) when found.
-  const BUILD_ID = "2026-12-01-about";
+  const BUILD_ID = "2026-12-01-voice";
   (function checkForUpdate() {
     if (/[?&]v=/.test(location.search)) return;  // this load is already cache-busted
     fetch("index.html", { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(html => {
@@ -2309,13 +2308,13 @@
   }
 
   const VIEW_HINTS = {
-    flow: "What Congress is buying NOW that it was not buying a window ago — new money, not old positions.",
-    home: "Every disclosed trade, filing and signal in one flow — scroll through, or dive into any section.",
-    overview: "Everything happening right now — dollar-weighted from disclosed STOCK Act filings.",
-    insiders: "Corporate officers, directors & 10% owners trading their own stock — SEC Form 4.",
-    sentiment: "Wall Street vs the Crowd — analyst buy ratings and price targets next to retail social buzz.",
-    screener: "The whole US market filtered by investment philosophy — momentum, value, trend, mean-reversion.",
-    bills: "The legislation moving through each sector — and the trades in the stocks it would benefit.",
+    flow: "What Congress is buying NOW that it was not buying a window ago. New money, not old positions.",
+    home: "Every disclosed trade, filing and signal in one flow. Scroll through, or dive into any section.",
+    overview: "Everything happening right now, dollar-weighted from disclosed STOCK Act filings.",
+    insiders: "Corporate officers, directors & 10% owners trading their own stock. SEC Form 4.",
+    sentiment: "Wall Street vs the Crowd. Analyst buy ratings and price targets next to retail social buzz.",
+    screener: "The whole US market filtered by investment philosophy: momentum, value, trend, mean-reversion.",
+    bills: "The legislation moving through each sector, and the trades in the stocks it would benefit.",
     politicians: "Every member ranked by the actual return on their disclosed trades.",
     stocks: "What Congress is buying and selling, aggregated per ticker. Quiver-style consensus.",
   };
@@ -2344,7 +2343,7 @@
     const up = t.return_pct >= 0;
     const pct = `${up ? "+" : ""}${Number(t.return_pct).toFixed(1)}%`;
     if (t.gain_value != null) {
-      return `<span class="pnl ${up ? "pnl-up" : "pnl-down"}" title="Paper P&amp;L since purchase — $${t.entry_price} → $${t.last_price}">${pct}<span class="pnl-d">${signedMoney(t.gain_value)}</span></span>`;
+      return `<span class="pnl ${up ? "pnl-up" : "pnl-down"}" title="Paper P&amp;L since purchase &middot; $${t.entry_price} → $${t.last_price}">${pct}<span class="pnl-d">${signedMoney(t.gain_value)}</span></span>`;
     }
     return `<span class="pnl ${up ? "pnl-up" : "pnl-down"} pnl-since" title="Stock ${up ? "rose" : "fell"} ${pct} since this sale">${pct}<span class="pnl-d">since sale</span></span>`;
   }
@@ -2437,7 +2436,7 @@
     el.style.padding = "";
     const p = DATA.performance;
     if (!p || !p.series || p.series.length < 2) {
-      el.innerHTML = `<div class="hero-empty">Performance backtest is unavailable in this data build — it appears after the next refresh with price data.</div>`;
+      el.innerHTML = `<div class="hero-empty">Performance backtest is unavailable in this data build. It appears after the next refresh with price data.</div>`;
       return;
     }
     const slice = sliceSeries(p.series, perfRange);
@@ -2456,7 +2455,7 @@
       <div class="hero-top">
         <div>
           <div class="hero-title">Follow-Congress Index vs S&amp;P 500</div>
-          <div class="hero-sub">Equal-weighted — buy when they buy, close when they sell · Quiver's public method · ${p.n_positions} trades</div>
+          <div class="hero-sub">Equal-weighted: buy when they buy, close when they sell · Quiver's public method · ${p.n_positions} trades</div>
         </div>
         <div class="range-tabs" id="rangeTabs">${Object.keys(RANGE_DAYS).map(r => `<button class="range-tab ${r === perfRange ? "active" : ""}" data-range="${r}">${r}</button>`).join("")}</div>
       </div>
@@ -2622,7 +2621,7 @@
       // the prose is dropped on phones, where it was eating 226px of a 375px
       // row and squeezing the search field down to two characters
       document.getElementById("statusBadge").innerHTML =
-        `<span class="live-dot"></span><span class="sb-long">LIVE — updated </span><b>${asOf}</b>`;
+        `<span class="live-dot"></span><span class="sb-long">LIVE &middot; updated </span><b>${asOf}</b>`;
       document.getElementById("footerUpdated").textContent = `Not investment advice · data as of ${asOf}`;
       route();  // honor any deep-link hash on first load
     } catch (err) {
@@ -2756,14 +2755,14 @@
   function sectorGroupsHTML() {
     const entries = Object.entries(DATA.sectors);
     const byTrades = (a, b) => (b[1].trade_count || 0) - (a[1].trade_count || 0);
-    // Bonds/Funds is the residual bucket — keep it last regardless of size.
+    // Bonds/Funds is the residual bucket, so keep it last regardless of size.
     const ecoSort = (a, b) => (a[0] === "OTHER") - (b[0] === "OTHER") || byTrades(a, b);
     const eco = entries.filter(([, s]) => s.group === "economy").sort(ecoSort);
     const themes = entries.filter(([, s]) => s.group !== "economy").sort(byTrades);
     const grid = list => `<div class="sector-grid">${list.map(([c, s]) => sectorCardHTML(c, s)).join("")}</div>`;
     let html = grid(eco);
     if (themes.length) {
-      html += `<div class="section-head" style="margin-top:26px;"><span class="section-title">Policy themes</span><span class="section-count">bill-linked niches — the politics → stock nexus</span></div>${grid(themes)}`;
+      html += `<div class="section-head" style="margin-top:26px;"><span class="section-title">Policy themes</span><span class="section-count">bill-linked niches &middot; the politics → stock nexus</span></div>${grid(themes)}`;
     }
     return html;
   }
@@ -2848,7 +2847,7 @@
         <div class="lead-eyebrow">Legislation in motion</div>
         ${DATA.bills_stale ? `<div class="stale-note">Congress.gov could not be reached on the last run, so these bills are carried over from the previous one. Every other section is current.</div>` : ""}
         <h1 class="lead-h1">The bills<br>behind the trades</h1>
-        <p class="lead-tagline">The measures moving through Congress that actually reach share prices — ranked by how far they have advanced. Open any bill to see the stocks positioned to benefit and the trades disclosed in exactly those tickers.</p>
+        <p class="lead-tagline">The measures moving through Congress that actually reach share prices, ranked by how far they have advanced. Open any bill to see the stocks positioned to benefit and the trades disclosed in exactly those tickers.</p>
         <div class="lead-stat-row">
           <div class="lead-stat"><b>${all.length}</b><i>bills tracked</i></div>
           <div class="lead-stat"><b style="color:var(--accent)">${all.filter(b => b.key_bill).length}</b><i>key bills</i></div>
@@ -2865,7 +2864,7 @@
             <span class="bh-n">${esc(b.status || "—")}</span>
           </button>`;
         }).join("") || `<div class="empty-note">No bills in the current window.</div>`}
-        <div class="bh-cap">${approp} of the ${all.length} are appropriations bills — the ones that move money.</div>
+        <div class="bh-cap">${approp} of the ${all.length} are appropriations bills, the ones that move money.</div>
       </div>
     </section>`;
     if (bills.length === 0) return hero + `<div class="empty-note">No ${keyBillsOnly ? "key " : ""}bills in this sector for the current data window.</div>`;
@@ -2904,7 +2903,7 @@
         ${b.impact_analysis ? `
         <div class="impact-box">
           <div class="impact-head">
-            <span class="impact-label">Market impact — how this helps or hurts stocks</span>
+            <span class="impact-label">Market impact &middot; how this helps or hurts stocks</span>
             <span class="impact-badge ${esc(b.impact_direction || "neutral")}">${esc(b.impact_direction || "neutral")}</span>
           </div>
           <div class="impact-text">${esc(b.impact_analysis)}</div>
@@ -2917,8 +2916,8 @@
         <span class="detail-eyebrow">What this bill would do</span>
         ${b.summary
           ? `<div class="bill-summary">${esc(b.summary).replace(/\n\n/g, "</p><p>").replace(/^/, "<p>").replace(/$/, "</p>")}</div>`
-          : `<div class="empty-note">No plain-language summary has been published for this bill yet — common for recently introduced bills. The latest official action and the businesses positioned to benefit are below.</div>`}
-        <div class="detail-row" style="margin-top:8px;font-size:12px;color:var(--text-faint);">Latest action · ${fmtDate(b.latest_action?.date)} — ${esc(b.latest_action?.text || "—")}</div>
+          : `<div class="empty-note">No plain-language summary has been published for this bill yet. That is common for recently introduced bills. The latest official action and the businesses positioned to benefit are below.</div>`}
+        <div class="detail-row" style="margin-top:8px;font-size:12px;color:var(--text-faint);">Latest action · ${fmtDate(b.latest_action?.date)} &middot; ${esc(b.latest_action?.text || "—")}</div>
         ${b.dollar_figures && b.dollar_figures.length ? `<div class="dollar-chips" style="margin-top:8px;">${b.dollar_figures.map(d => `<span class="dollar-chip">${esc(d)}</span>`).join("")}</div>` : ""}
         <div class="detail-cols">
           <div>
@@ -2948,8 +2947,8 @@
   // member's excess return is statistical noise, so we don't rank them on it.
   const MIN_SCORED_BUYS = 3;
   const MEMBER_SORTS = {
-    alpha:   { label: "Alpha",    fn: m => m.alpha_adj,        floor: true, sub: "excess return vs the S&P over the same holding periods, confidence-adjusted — shrunk toward the group average so a lucky one- or two-trade streak can't top the board (needs ≥3 scored buys). Measured from the member's own dealing date, which nobody else could trade at" },
-    filed:   { label: "Implementable", fn: m => m.alpha_filed_adj, floor: true, sub: "the same alpha, but every position opened at the first close AFTER the filing went public — the earliest a follower could act. This is the only number you could have earned" },
+    alpha:   { label: "Alpha",    fn: m => m.alpha_adj,        floor: true, sub: "excess return vs the S&P over the same holding periods, confidence-adjusted, shrunk toward the group average so a lucky one- or two-trade streak can't top the board (needs ≥3 scored buys). Measured from the member's own dealing date, which nobody else could trade at" },
+    filed:   { label: "Implementable", fn: m => m.alpha_filed_adj, floor: true, sub: "the same alpha, but every position opened at the first close AFTER the filing went public, the earliest a follower could act. This is the only number you could have earned" },
     return:  { label: "Return",   fn: m => m.portfolio_return, floor: true, sub: "raw paper return on disclosed buys, before benchmarking (needs ≥3 scored buys)" },
     winrate: { label: "Win rate", fn: m => m.win_rate,         floor: true, sub: "share of buys now in the green (needs ≥3 scored buys)" },
     volume:  { label: "Volume",   fn: m => m.total_value,      sub: "total disclosed dollar volume" },
@@ -3000,7 +2999,7 @@
       const lead = topSet.has(m.member);
       const col = lead ? "var(--accent)" : m.alpha_adj >= 0 ? "var(--good)" : "var(--bad)";
       return `<circle class="sw-dot" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${lead ? R + 1.4 : R}" fill="${col}"
-        opacity="${lead ? 1 : 0.5}" data-member="${esc(m.member)}"><title>${esc(cleanMemberName(m.member))} — ${m.alpha_adj > 0 ? "+" : ""}${m.alpha_adj}% adj. alpha on ${m.priced_buys} scored buys</title></circle>`;
+        opacity="${lead ? 1 : 0.5}" data-member="${esc(m.member)}"><title>${esc(cleanMemberName(m.member))} &middot; ${m.alpha_adj > 0 ? "+" : ""}${m.alpha_adj}% adj. alpha on ${m.priced_buys} scored buys</title></circle>`;
     }).join("");
 
     const ahead = pts.filter(m => m.alpha_adj > 0).length;
@@ -3026,7 +3025,7 @@
     if (members.length === 0) return partyChips(total) + `<div class="empty-note">No members match this filter for the current window.</div>`;
 
     const sort = MEMBER_SORTS[memberSort] || MEMBER_SORTS.return;
-    // For alpha, only members with enough scored buys are eligible — thin
+    // For alpha, only members with enough scored buys are eligible. Thin
     // samples are noise, not skill.
     // the implementable ranking gates on filing-date-priced buys, not trade-date ones
     const floorKey = memberSort === "filed" ? "filed_buys" : "priced_buys";
@@ -3059,7 +3058,7 @@
         <div class="lead-hero-copy">
           <div class="lead-eyebrow">Congress Trading · ${scored.length} tracked</div>
           <h1 class="lead-h1">Who's beating<br>the market</h1>
-          <p class="lead-tagline">Ranked by <b>alpha</b> — how far a member's buys beat the S&amp;P over the same holding period, confidence-adjusted so a lucky two-trade streak can't top the board. Switch the ranking to <b>Implementable</b> to price in the disclosure lag: the same positions opened only once the filing was public.</p>
+          <p class="lead-tagline">Ranked by <b>alpha</b>: how far a member's buys beat the S&amp;P over the same holding period, confidence-adjusted so a lucky two-trade streak can't top the board. Switch the ranking to <b>Implementable</b> to price in the disclosure lag: the same positions opened only once the filing was public.</p>
           <div class="lead-stat-row">
             <div class="lead-stat"><b>${beatPct}%</b><i>beat the S&amp;P on their own dates</i></div>
             <div class="lead-stat"><b class="${median > 0 ? "up" : "down"}">${median != null ? (median > 0 ? "+" : "") + median.toFixed(1) + "%" : "—"}</b><i>median alpha</i></div>
@@ -3082,7 +3081,7 @@
         if (!L) return "";
         return `<div class="rc-note" style="margin:0 0 16px;padding:14px 18px;border:1px solid var(--line-soft);border-radius:14px;border-top:1px solid var(--line-soft)">
           <b>Read this board with the sample size in mind.</b> Of ${L.tstat_tested} members with a testable record, ${L.tstat_strong}
-          clear |t|&nbsp;&gt;&nbsp;2 on their implementable returns — against roughly ${L.tstat_expected_by_chance} you would expect from luck alone.
+          clear |t|&nbsp;&gt;&nbsp;2 on their implementable returns, against roughly ${L.tstat_expected_by_chance} you would expect from luck alone.
           Most of the names at the top of this list are <em>not</em> individually distinguishable from chance; the ranking is a starting point, not a verdict.</div>`;
       })()}
       <div class="lead-list">${visible.map((m, i) => renderLeaderRow(m, i + 1, maxAbs)).join("")}</div>
@@ -3118,7 +3117,7 @@
       `<i class="lead-alt">${showFiled ? "as traded" : "implementable"} <b class="${other >= 0 ? "up" : "down"}">${other > 0 ? "+" : ""}${other}%</b></i>`;
     // |t| > 2 on a per-ticker-clustered test: worth a look, not proof
     const sig = m.tstat != null && Math.abs(m.tstat) > 2
-      ? `<span class="sig-dot ${m.tstat > 0 ? "pos" : "neg"}" title="t = ${m.tstat} on one observation per distinct ticker — distinguishable from noise, though holding periods overlap">t ${m.tstat > 0 ? "+" : ""}${m.tstat}</span>` : "";
+      ? `<span class="sig-dot ${m.tstat > 0 ? "pos" : "neg"}" title="t = ${m.tstat} on one observation per distinct ticker &middot; distinguishable from noise, though holding periods overlap">t ${m.tstat > 0 ? "+" : ""}${m.tstat}</span>` : "";
     // a record that collapses when its single best name is removed is one
     // position wearing a track record's clothes
     const frag = m.one_name && m.jk_dropped
@@ -3209,7 +3208,7 @@
       <div class="modal-body">
         ${m.portfolio_return != null ? `
         <div class="track-banner">
-          <div class="track-main"><div class="track-label">${m.alpha_adj != null ? "Alpha — vs S&amp;P 500 <span style='opacity:.6;font-weight:600'>(confidence-adj.)</span>" : "Track record"}</div><div class="track-val">${returnPill(m.alpha_adj != null ? m.alpha_adj : m.portfolio_return, true)}</div><div class="track-note">${m.alpha_adj != null ? `${m.priced_buys} scored buys · shrunk toward the ${(m.alpha_prior ?? 0) >= 0 ? "+" : ""}${m.alpha_prior}% group average` : `paper return on ${m.priced_buys} scored buys`}</div></div>
+          <div class="track-main"><div class="track-label">${m.alpha_adj != null ? "Alpha &middot; vs S&amp;P 500 <span style='opacity:.6;font-weight:600'>(confidence-adj.)</span>" : "Track record"}</div><div class="track-val">${returnPill(m.alpha_adj != null ? m.alpha_adj : m.portfolio_return, true)}</div><div class="track-note">${m.alpha_adj != null ? `${m.priced_buys} scored buys · shrunk toward the ${(m.alpha_prior ?? 0) >= 0 ? "+" : ""}${m.alpha_prior}% group average` : `paper return on ${m.priced_buys} scored buys`}</div></div>
           <div class="track-splits">
             ${m.alpha != null ? `<div class="track-split"><b style="color:${m.alpha >= 0 ? "var(--good)" : "var(--bad)"}">${m.alpha > 0 ? "+" : ""}${m.alpha}%</b><i>raw alpha</i></div>` : ""}
             ${m.portfolio_return != null ? `<div class="track-split"><b style="color:${m.portfolio_return >= 0 ? "var(--good)" : "var(--bad)"}">${m.portfolio_return > 0 ? "+" : ""}${m.portfolio_return}%</b><i>raw return</i></div>` : ""}
@@ -3225,7 +3224,7 @@
           <div class="mstat"><div class="mstat-v">${m.distinct_tickers}</div><div class="mstat-l">Tickers</div></div>
         </div>
         ${sectorRows.length ? `
-          <span class="detail-eyebrow">Sector allocation — dollar-weighted</span>
+          <span class="detail-eyebrow">Sector allocation &middot; dollar-weighted</span>
           <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:6px;">${sectorRows.map(([code, val]) => {
             const sc = sectorMeta(code);
             return `<div style="display:flex;align-items:center;gap:10px;">
@@ -3236,7 +3235,7 @@
           }).join("")}</div>` : ""}
         <span class="detail-eyebrow">Trading activity over time</span>
         ${chartTimeline(trades)}
-        <span class="detail-eyebrow">Disclosed portfolio — newest first (${m.trade_count})</span>
+        <span class="detail-eyebrow">Disclosed portfolio &middot; newest first (${m.trade_count})</span>
         <div class="data-table-wrap"><table class="data-table">
           <thead><tr><th>Tx Date</th><th>Ticker</th><th>Company / Asset</th><th>Type</th><th>Est. $</th><th>Gain / Loss</th><th></th></tr></thead>
           <tbody>${trades.slice(0, 80).map(t => `
@@ -3404,9 +3403,9 @@
       <div class="cv-verdict">
         <span class="cv-badge ${good ? "yes" : "no"}">${good ? "Holds up so far" : "Not proven yet"}</span>
         <p>${good
-          ? `Higher-scoring buys have gone on to do better, by <b>${spread > 0 ? "+" : ""}${spread} points</b> between the top and bottom quartile on typical outcomes. The verdict runs on the <b>rank</b> correlation (ρ&nbsp;=&nbsp;${C.r}, t&nbsp;=&nbsp;${C.t}), which only cares about ordering — the magnitude-based version is weaker at ${C.r_pearson}${C.r_trimmed != null ? `, and ${C.r_trimmed} once the three largest outcomes are removed` : ""}.`
-          : `The top quartile has outperformed the bottom by <b>${spread > 0 ? "+" : ""}${spread} points</b> on typical outcomes, which looks encouraging — but across only <b>${C.n}</b> scored buys the rank correlation (ρ&nbsp;=&nbsp;${C.r}, t&nbsp;=&nbsp;${C.t}) is <b>not yet distinguishable from chance</b>. Treat the score as a way to sort the list, not as evidence it predicts returns.`}
-        <br><span class="cv-caveat">Re-tested on every refresh against just ${C.n} scored buys${C.provisional ? " — below the sample this panel treats as a real verdict" : ""}, so expect this to move. A threshold checked repeatedly on a small sample will cross it eventually.</span></p>
+          ? `Higher-scoring buys have gone on to do better, by <b>${spread > 0 ? "+" : ""}${spread} points</b> between the top and bottom quartile on typical outcomes. The verdict runs on the <b>rank</b> correlation (ρ&nbsp;=&nbsp;${C.r}, t&nbsp;=&nbsp;${C.t}), which only cares about ordering. The magnitude-based version is weaker at ${C.r_pearson}${C.r_trimmed != null ? `, and ${C.r_trimmed} once the three largest outcomes are removed` : ""}.`
+          : `The top quartile has outperformed the bottom by <b>${spread > 0 ? "+" : ""}${spread} points</b> on typical outcomes, which looks encouraging, but across only <b>${C.n}</b> scored buys the rank correlation (ρ&nbsp;=&nbsp;${C.r}, t&nbsp;=&nbsp;${C.t}) is <b>not yet distinguishable from chance</b>. Treat the score as a way to sort the list, not as evidence it predicts returns.`}
+        <br><span class="cv-caveat">Re-tested on every refresh against just ${C.n} scored buys${C.provisional ? ", below the sample this panel treats as a real verdict" : ""}, so expect this to move. A threshold checked repeatedly on a small sample will cross it eventually.</span></p>
       </div>
       <div class="cv-bars">${cells}</div>
     </div>`;
@@ -3441,7 +3440,7 @@
       ${cell("45 → 12 pts", "Who bought", "C-suite scores highest, then directors, then passive 10% holders. Executives know the operating picture.")}
       ${cell("up to 24 pts", "How much", "Scaled by dollar size, so a $1M bet outranks a token $10k purchase.")}
       ${cell("up to 18 pts", "How many", "Several insiders buying the same stock in one window beats a single idiosyncratic bet.")}
-      ${cell("12 pts", "Into weakness", "Buying after a ~30-day decline is the opportunistic kind that predicts returns — not a routine scheduled purchase.")}
+      ${cell("12 pts", "Into weakness", "Buying after a ~30-day decline is the opportunistic kind that predicts returns, not a routine scheduled purchase.")}
       ${cell("8 + 10 pts", "Confirmation", "Above the 200-day average, and members of Congress buying the same name.")}
     </div>`;
   }
@@ -3453,7 +3452,7 @@
       return `<section class="data-section"><div class="lead-hero"><div class="lead-hero-copy">
         <div class="lead-eyebrow">SEC Form 4 · insider alpha</div><h1 class="lead-h1">Insider<br>alpha</h1>
         <p class="lead-tagline">The open-market bets corporate insiders make on their own stock.</p></div></div>
-        <div class="empty-note">No open-market insider buys captured yet — this fills in as SEC Form 4 filings are scraped over the coming runs.</div></section>`;
+        <div class="empty-note">No open-market insider buys captured yet. This fills in as SEC Form 4 filings are scraped over the coming runs.</div></section>`;
     const st = ins.stats || {}, tiers = st.tiers || {}, sig = ins.signal || {};
     const bc = st.buy_count || 0, sc = st.sell_count || 0;
     const sentiment = (bc + sc) ? Math.round(bc / (bc + sc) * 100) : 50;
@@ -3479,7 +3478,7 @@
         <div class="lead-hero-copy">
           <div class="lead-eyebrow">SEC Form 4 · open-market buys · ${ins.window_days || 120}d</div>
           <h1 class="lead-h1">Insider<br>alpha</h1>
-          <p class="lead-tagline">Not every insider buy is a signal. We score each open-market purchase on what the research says actually predicts returns — <b>C-suite over passive 10% holders</b>, clustered buying, buys <b>into weakness</b>, trend confirmation and Congress overlap — then track how each has done since.</p>
+          <p class="lead-tagline">Not every insider buy is a signal. We score each open-market purchase on what the research says actually predicts returns: <b>C-suite over passive 10% holders</b>, clustered buying, buys <b>into weakness</b>, trend confirmation and Congress overlap, then track how each has done since.</p>
         </div>
         ${(() => {
           const items = top.slice(0, 3).map(x => ({
@@ -3508,19 +3507,19 @@
 
       <div class="dash-grid" style="margin-top:44px;">
         <div class="dash-card">
-          <div class="dash-title">Open-market buy/sell mix</div><div class="dash-sub">Insider sells carry little signal (diversification, taxes) — buying is the tell</div>
+          <div class="dash-title">Open-market buy/sell mix</div><div class="dash-sub">Insider sells carry little signal (diversification, taxes). Buying is the tell</div>
           <div style="display:flex;justify-content:center">${gaugeSVG(sentiment, sentiment + "%", sentiment >= 55 ? "Net buying" : sentiment <= 45 ? "Net selling" : "Mixed")}</div>
           <div class="gauge-cap" style="text-align:center">${bc} buys (${fmtMoney(st.total_buy_value || 0)}) vs ${sc} sells (${fmtMoney(st.total_sell_value || 0)})</div>
         </div>
         <div class="dash-card">
-          <div class="dash-title">Who's buying</div><div class="dash-sub">Open-market buys by insider role — execs are the strongest signal</div>
+          <div class="dash-title">Who's buying</div><div class="dash-sub">Open-market buys by insider role &middot; execs are the strongest signal</div>
           ${donutSVG(roleSegs, bc, "buys")}
         </div>
       </div>
 
       <div class="section-head" style="margin-top:44px;"><span class="section-title">Every insider buy</span><span class="section-count">open-market purchases · newest first</span></div>
       ${table(ins.recent_buys || [], "No insider buys captured yet.")}
-      <details class="ins-sells-wrap"><summary>Insider sells (${sc}) — low predictive value, shown for completeness</summary>
+      <details class="ins-sells-wrap"><summary>Insider sells (${sc}) &middot; low predictive value, shown for completeness</summary>
         ${table(ins.recent_sells || [], "No insider sells captured yet.")}</details>
     </section>`;
   }
@@ -3762,7 +3761,7 @@
       e.hidden = !tks.length;
     });
     if (!tks.length) {
-      host.innerHTML = `<div class="wl-empty">Star any ticker on the site to track it here. Your list stays in this browser — no account, nothing sent anywhere.</div>`;
+      host.innerHTML = `<div class="wl-empty">Star any ticker on the site to track it here. Your list stays in this browser. No account, nothing sent anywhere.</div>`;
       return;
     }
     // keep whatever order the site ranks them in, most-signalled first
@@ -4004,7 +4003,7 @@
         actively managed, which is everything else.</p>
         <p>Passive dollars earn the market return by construction. All dollars together <em>are</em>
         the market, so together they earn the market return. Therefore the active dollars as a group
-        must also earn exactly the market return &mdash; <b>before costs</b>. After costs, the
+        must also earn exactly the market return, <b>before costs</b>. After costs, the
         average active dollar must earn <b>less</b> than the market, by precisely what it paid in
         fees and trading.</p>
         <p>This says nothing about whether markets are efficient or whether anyone is skilled. It is
@@ -4016,7 +4015,7 @@
         clever. It is hard because it is a zero-sum game with a fee attached.</div>
         <div class="ln-cite">Sharpe, W. (1991), <em>The Arithmetic of Active Management</em>,
         Financial Analysts Journal.
-        <a href="https://web.stanford.edu/~wfsharpe/art/active/active.htm" target="_blank" rel="noopener">Read it &mdash; it is two pages</a></div>`,
+        <a href="https://web.stanford.edu/~wfsharpe/art/active/active.htm" target="_blank" rel="noopener">Read it. It is two pages</a></div>`,
     },
     {
       id: "stock-picking",
@@ -4027,8 +4026,7 @@
         <p>This is the finding that should change how you think about owning individual companies.
         Hendrik Bessembinder took every US common stock since 1926 and asked a simple question: over
         its entire life, how did each one do?</p>
-        <p><b>58% returned less than one-month Treasury bills.</b> Not less than the stock market
-        &mdash; less than the single safest, dullest asset available. The most common single outcome,
+        <p><b>58% returned less than one-month Treasury bills.</b> Not less than the stock market. Less than the single safest, dullest asset available. The most common single outcome,
         the modal lifetime return, was <b>&minus;100%</b>. A total loss.</p>
         <p>So where did the famous long-run returns come from? <b>Just over 4% of listed companies
         account for the entire net gain of the US stock market since 1926.</b> The other 96%,
@@ -4036,7 +4034,7 @@
         <p>Consider what that does to a concentrated portfolio. If nearly all the gains come from a
         small minority of names, then holding ten stocks is largely a bet that you have found one of
         them. The mathematically likely outcome is that you miss them and end up holding the 96%.
-        Owning the whole market is not the timid choice &mdash; it is the only way to
+        Owning the whole market is not the timid choice. It is the only way to
         <em>guarantee</em> holding the few that matter.</p>
         <div class="ln-key"><b>The one idea</b>Stock returns are not a bell curve. They are a few
         enormous winners and a long tail of losers, which is precisely the shape that punishes
@@ -4064,8 +4062,7 @@
         worse than the published one.</p>
         <div class="ln-key"><b>The one idea</b>If most full-time professionals cannot beat the index
         over fifteen years, a confident feeling about a company is not an edge.</div>
-        <div class="ln-cite">S&amp;P Dow Jones Indices, <em>SPIVA U.S. Scorecard</em>. Figures vary
-        by edition &mdash; check the current one rather than quoting this page.
+        <div class="ln-cite">S&amp;P Dow Jones Indices, <em>SPIVA U.S. Scorecard</em>. Figures vary by edition, so check the current one rather than quoting this page.
         <a href="https://www.spglobal.com/spdji/en/research-insights/spiva/" target="_blank" rel="noopener">SPIVA</a></div>`,
     },
     {
@@ -4078,8 +4075,7 @@
         decent minority of day traders genuinely do make money. That is enough to keep the story
         alive, fill social feeds with winners, and make everyone else look like they just did not
         try hard enough.</p>
-        <p>Barber, Lee, Liu and Odean tracked the <b>entire Taiwanese market from 1992 to 2006</b>
-        &mdash; every day trader, around 360,000 of them in an average year. Their finding:
+        <p>Barber, Lee, Liu and Odean tracked the <b>entire Taiwanese market from 1992 to 2006</b>. That is every day trader, around 360,000 of them in an average year. Their finding:
         <b>about 13% earn a profit net of fees in a typical year, but fewer than 1%, roughly 1,000
         people out of 360,000, beat the market consistently.</b></p>
         <p>The distance between 13% and 1% is the illusion in one line. A single profitable year is
@@ -4087,7 +4083,7 @@
         found a method.</p>
         <p>The earlier Barber and Odean study of 66,465 US households from 1991 to 1996 shows the
         mechanism. Households that traded most earned <b>11.4% a year</b> while the market returned
-        <b>17.9%</b>; those who traded least earned <b>18.5%</b>. The crucial detail is this:
+        <b>17.9%</b>; those who traded least earned <b>18.5%</b>. And the part that matters:
         <b>before costs there was very little difference between what the frequent and infrequent
         traders picked.</b> The heavy traders were not worse at choosing stocks. The entire gap was
         what it cost them to keep changing their minds.</p>
@@ -4109,7 +4105,7 @@
         neither annual nor small, because money taken out also stops compounding for every year
         that follows.</p>
         <p>Take a single deposit left alone for 40 years at a 7% return. With no fee it multiplies
-        roughly 15-fold. At a 1% annual fee it multiplies roughly 10-fold &mdash; you keep about
+        roughly 15-fold. At a 1% annual fee it multiplies roughly 10-fold, so you keep about
         <b>two thirds</b> of what you would have had. At 2%, roughly <b>half</b>.</p>
         <p>Nothing went wrong in that example. No crash, no bad decision. That is the baseline
         outcome of a fee most people would call reasonable.</p>
@@ -4125,7 +4121,7 @@
       title: "Risk is not the same as losing money",
       lede: "What ruins people is rarely volatility. It is being forced to sell during it.",
       body: `
-        <p>In finance "risk" usually means volatility &mdash; how much a price swings about. But
+        <p>In finance "risk" usually means volatility, or how much a price swings about. But
         volatility only becomes a loss if you sell while it is down. For someone who truly will not
         touch the money for thirty years, a 40% drawdown is painful and temporary. For someone who
         needs it next year, the identical drawdown is permanent.</p>
@@ -4171,10 +4167,9 @@
       lede: "Boring, and close to unanimous. This describes research findings, not a recommendation for you.",
       body: `
         <p>Everything above describes how markets behave. What follows is what the research
-        consistently finds works better than the alternatives &mdash; <b>not advice, and not
-        tailored to anybody.</b> What suits a particular person depends on their circumstances,
+        consistently finds works better than the alternatives. <b>It is not advice, and not tailored to anybody.</b> What suits a particular person depends on their circumstances,
         their timeline and their obligations, none of which a website can know.</p>
-        <p>With that said, the literature points one way with unusual agreement:</p>
+        <p>Even so, the literature points one way with unusual agreement:</p>
         <ul class="ln-list">
           <li><b>Own broadly rather than narrowly.</b> If 4% of stocks produce the gains, owning
           everything is how you guarantee owning them.</li>
@@ -4206,7 +4201,7 @@
         disclose their trades, so it can be measured rather than argued about.</p>
         <p>The catch is the disclosure lag. A member trades, and the filing appears a median of
         <b>${(DATA.lag_study || {}).lag_median != null ? (DATA.lag_study || {}).lag_median + " days" : "several weeks"}</b>
-        later. A follower cannot buy at the member's price &mdash; only at the price on the day it
+        later. A follower cannot buy at the member's price, only at the price on the day it
         became public. So this site scores every trade from the <b>filing date</b>, the first moment
         a reader could actually have acted.</p>
         <p>Measured that way, across
@@ -4267,8 +4262,7 @@
 
       <div class="ln-warn">
         <b>This is education, not advice.</b> Nothing here is a recommendation to buy or sell
-        anything, and none of it is tailored to your circumstances. Every figure is sourced and
-        linked &mdash; check them rather than trusting this page.
+        anything, and none of it is tailored to your circumstances. Every figure is sourced and linked, so check them rather than trusting this page.
       </div>
 
       <div class="ln-grid">
@@ -4451,8 +4445,7 @@
       `
       <div class="legal-callout good">
         <b>No personal data is collected, stored or shared by this site.</b> There is no sign-up,
-        no login, no contact form, no advertising and no analytics. We have no server that receives
-        anything about you \u2014 the site is a set of static files and a data file your browser
+        no login, no contact form, no advertising and no analytics. We have no server that receives anything about you. The site is a set of static files and a data file your browser
         downloads and processes locally.
       </div>
 
@@ -4472,7 +4465,7 @@
           <tr><td><code>la.ack.v1</code></td><td>Remembers that you dismissed the risk notice</td><td>You dismiss the notice</td></tr>
         </tbody>
       </table></div>
-      <p>You can erase both at any time \u2014 clear site data for this domain in your browser, or
+      <p>You can erase both at any time. Clear site data for this domain in your browser, or
       use the button below. The site works exactly the same without them; if storage is
       unavailable (a private window, or blocked site data) the features simply become inert.</p>
       <p><button class="ap-btn ghost" id="clearStorage">Clear everything this site has stored</button>
@@ -4486,7 +4479,7 @@
         request metadata including IP addresses under its own privacy practices; we do not receive,
         control or have access to those logs. See GitHub's
         <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">privacy statement</a>.</li>
-        <li><b>www.congress.gov</b> \u2014 official member portraits are loaded directly from
+        <li><b>www.congress.gov</b>: official member portraits are loaded directly from
         Congress's own servers rather than copied here. If you would rather not contact congress.gov,
         blocking images for this site leaves everything else working; initials are shown instead.</li>
       </ul>
@@ -4497,9 +4490,7 @@
       contacted if you click them, and they have their own privacy practices.</p>
 
       <h2>Your rights</h2>
-      <p>Rights under the GDPR, UK GDPR, CCPA/CPRA and similar laws \u2014 access, correction,
-      deletion, portability, objection, and opting out of sale or sharing \u2014 apply to personal
-      data a site holds about you. We hold none, so there is nothing to disclose, correct, delete,
+      <p>Rights under the GDPR, UK GDPR, CCPA/CPRA and similar laws (access, correction, deletion, portability, objection, and opting out of sale or sharing) apply to personal data a site holds about you. We hold none, so there is nothing to disclose, correct, delete,
       export or opt out of. We do not sell or share personal information, because we do not have
       any. If you believe that is inaccurate, contact us and we will investigate.</p>
 
@@ -4552,9 +4543,7 @@
 
       <h2>5. Limitation of liability</h2>
       <p>To the fullest extent permitted by law, ${OWNER} and any contributors shall not be liable
-      for any direct, indirect, incidental, consequential, special or exemplary loss or damage \u2014
-      including lost profits, trading losses, or loss of data \u2014 arising out of or in connection
-      with your use of, or inability to use, the site or its data, whether or not advised of the
+      for any direct, indirect, incidental, consequential, special or exemplary loss or damage (including lost profits, trading losses, or loss of data) arising out of or in connection with your use of, or inability to use, the site or its data, whether or not advised of the
       possibility of such loss. Nothing in these terms excludes liability that cannot lawfully be
       excluded, such as liability for fraud, fraudulent misrepresentation, or death or personal
       injury caused by negligence.</p>
@@ -4565,8 +4554,7 @@
       verification and are not endorsements; we are not responsible for their content.</p>
 
       <h2>7. Intellectual property</h2>
-      <p>Underlying public records \u2014 filings, legislative data and US government works \u2014
-      are not owned by this project. The analysis, scoring methods, written commentary, design and
+      <p>Underlying public records (filings, legislative data and US government works) are not owned by this project. The analysis, scoring methods, written commentary, design and
       source code are the work of ${OWNER} and are made available under the licence stated in the
       project's repository. Typefaces are used under the SIL Open Font License 1.1; the licence text
       ships with the site at <code>fonts/OFL.txt</code>.</p>
@@ -4614,10 +4602,10 @@
               <td>Publicly published symbol files</td></tr>
           <tr><td><b>Yahoo Finance</b><br><span class="src-sub">query1/query2.finance.yahoo.com</span></td>
               <td>Daily closing prices, analyst ratings, market caps, sectors</td>
-              <td class="src-warn">Unofficial endpoints \u2014 see the note below</td></tr>
+              <td class="src-warn">Unofficial endpoints (see the note below)</td></tr>
           <tr><td><b>StockTwits</b><br><span class="src-sub">api.stocktwits.com</span></td>
               <td>Retail sentiment (share of recent messages tagged bullish)</td>
-              <td class="src-warn">Public API \u2014 subject to its own terms</td></tr>
+              <td class="src-warn">Public API, subject to its own terms</td></tr>
           <tr><td><b>Congress.gov images</b><br><span class="src-sub">www.congress.gov</span></td>
               <td>Official member portraits, hot-linked not copied</td>
               <td>US government work</td></tr>
@@ -4751,7 +4739,7 @@
       return `<section class="data-section"><div class="lead-hero"><div class="lead-hero-copy">
         <div class="lead-eyebrow">Capital flow</div><h1 class="lead-h1">Where the money<br>is moving</h1>
         <p class="lead-tagline">New congressional positions, tracked by filing date.</p></div></div>
-        <div class="empty-note">Flow needs a longer run of filings than we have yet — it appears once enough history accumulates.</div></section>`;
+        <div class="empty-note">Flow needs a longer run of filings than we have yet. It appears once enough history accumulates.</div></section>`;
 
     const B = F[flowWindow] || F.w90 || {};
     const tab = (k, l) => `<button class="rt-btn ${flowWindow === k ? "active" : ""}" data-flowwin="${k}">${l}</button>`;
@@ -4774,7 +4762,7 @@
         <div class="lead-hero-copy">
           <div class="lead-eyebrow">Capital flow · by filing date</div>
           <h1 class="lead-h1">Where the money<br>is moving</h1>
-          <p class="lead-tagline">The Stocks board shows where congressional money <b>sits</b>. This shows where it is <b>going</b>. Everything here counts distinct members who filed inside a window against the window immediately before it — so a name that eight members have held for a year does not look like a name eight members just bought.</p>
+          <p class="lead-tagline">The Stocks board shows where congressional money <b>sits</b>. This shows where it is <b>going</b>. Everything here counts distinct members who filed inside a window against the window immediately before it, so a name that eight members have held for a year does not look like a name eight members just bought.</p>
           <div class="lead-stat-row">
             <div class="lead-stat"><b>${(B.n_names || 0).toLocaleString()}</b><i>names filed in ${B.days} days</i></div>
             <div class="lead-stat"><b>${B.n_buyers || 0}</b><i>members buying</i></div>
@@ -4789,7 +4777,7 @@
         <span class="section-count">filings land a median ${DATA.lag_study ? DATA.lag_study.lag_median : 27} days after the trade, so a shorter window mostly shows paperwork</span>
       </div>
 
-      ${flowBlock("Consensus forming", `More members filed buys in the last ${B.days} days than in the ${B.days} before — a position being built, not held.`, B.building || [], "building")}
+      ${flowBlock("Consensus forming", `More members filed buys in the last ${B.days} days than in the ${B.days} before. A position being built, not held.`, B.building || [], "building")}
       ${flowBlock("Newly on the radar", `Nobody in Congress filed a buy in these names in the previous ${B.days} days.`, B.fresh || [], "fresh")}
       ${flowBlock("Being distributed", `More members selling than buying, with the dollars going the same way.`, B.exiting || [], "exiting")}
 
@@ -4897,7 +4885,7 @@
       const col = !div ? "var(--text-faint)" : g > 0 ? "var(--good)" : "var(--warn)";
       const r = div ? R + 1.3 : R;
       return `<circle class="dm-dot" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r.toFixed(1)}" fill="${col}"
-        opacity="${div ? 0.95 : 0.38}" data-ticker="${esc(s.ticker)}"><title>${esc(s.ticker)} — ${esc(s.company || "")}
+        opacity="${div ? 0.95 : 0.38}" data-ticker="${esc(s.ticker)}"><title>${esc(s.ticker)} &middot; ${esc(s.company || "")}
 Wall Street: ${esc((recMeta(s.rec) || ["?"])[0])} across ${s.n_analysts} analysts
 The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     }).join("");
@@ -4908,7 +4896,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
         <div class="dmap-head">
           <div>
             <div class="dmap-title">Where the pros and the crowd disagree</div>
-            <p class="dmap-sub">${pts.length} stocks with both real analyst coverage and real social volume, placed by how far the two camps have drifted apart. Both sides skew bullish — analysts rarely say sell — so it is the gap between them, not the direction of either, that carries information.</p>
+            <p class="dmap-sub">${pts.length} stocks with both real analyst coverage and real social volume, placed by how far the two camps have drifted apart. Both sides skew bullish, because analysts rarely say sell. It is the gap between them, not the direction of either, that carries information.</p>
           </div>
           <div class="dmap-legend">
             <span><i style="background:var(--good)"></i>${nPros} pros ahead</span>
@@ -4957,7 +4945,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
         <div class="lead-hero-copy">
           <div class="lead-eyebrow">Analyst ratings + social buzz · ${stocks.length} stocks</div>
           <h1 class="lead-h1">The Edge<br>board</h1>
-          <p class="lead-tagline">One <b>Edge score</b> per stock — analyst upside, congressional buying, insider buying, momentum and a <b>contrarian</b> read of the crowd. Pros ahead of an unexcited crowd rate up; euphoric retail running ahead of the pros gets marked down. No single signal is reliable alone.</p>
+          <p class="lead-tagline">One <b>Edge score</b> per stock: analyst upside, congressional buying, insider buying, momentum and a <b>contrarian</b> read of the crowd. Pros ahead of an unexcited crowd rate up; euphoric retail running ahead of the pros gets marked down. No single signal is reliable alone.</p>
           <div class="lead-stat-row">
             <div class="lead-stat"><b style="color:var(--accent)">${nEdge}</b><i>high-edge setups</i></div>
             <div class="lead-stat"><b class="${(avgUpside || 0) >= 0 ? "up" : "down"}">${avgUpside != null ? (avgUpside > 0 ? "+" : "") + avgUpside + "%" : "—"}</b><i>average upside to target</i></div>
@@ -5027,8 +5015,8 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       : Math.abs(g) < DIVERGENT
         ? `<div class="st-foot agree"><b>Analysts and the crowd broadly agree</b></div>`
         : g > 0
-          ? `<div class="st-foot pros"><b>Pros are ahead of the crowd</b> — the contrarian side of this trade</div>`
-          : `<div class="st-foot crowd"><b>The crowd is ahead of the pros</b> — retail running hot</div>`;
+          ? `<div class="st-foot pros"><b>Pros are ahead of the crowd</b> &middot; the contrarian side of this trade</div>`
+          : `<div class="st-foot crowd"><b>The crowd is ahead of the pros</b> &middot; retail running hot</div>`;
     return `<div class="street-card">
       <div class="st-top">
         <div style="min-width:0"><span class="st-ticker clickable-ticker" data-ticker="${esc(s.ticker)}">${esc(s.ticker)}</span><div class="st-co">${esc(s.company || "")}</div></div>
@@ -5043,25 +5031,25 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
   /* ---------- SCREENER VIEW (philosophy presets + custom builder) ---------- */
   const SCREENS = [
     { key: "smart", name: "Congress + Trend", metric: "in Congress", reverse: true, signature: true,
-      thesis: "The signature screen — mid-cap+ names that members of Congress are net-buying AND that are already in a confirmed uptrend (above the 200-day, positive 6-month). Where political conviction meets price momentum.",
+      thesis: "The signature screen: mid-cap+ names that members of Congress are net-buying AND that are already in a confirmed uptrend (above the 200-day, positive 6-month). Where political conviction meets price momentum.",
       sel: s => (s.cong || 0) > 0 && s.above200 && (s.r6 || 0) > 0, rank: s => s.cong },
     { key: "momentum", name: "Momentum", metric: "6M return", reverse: true,
-      thesis: "Ride the winners. Stocks in strong uptrends — above both their 50- and 200-day averages with powerful 6-month gains. The trend is your friend.",
+      thesis: "Ride the winners. Stocks in strong uptrends, above both their 50- and 200-day averages with powerful 6-month gains. The trend is your friend.",
       sel: s => s.above200 && (s.r6 || 0) > 15 && (s.vs200 || 0) > 5, rank: s => s.r6 },
     { key: "breakout", name: "52-Week Highs", metric: "% from high", reverse: true,
-      thesis: "New highs beget new highs. Names within a few percent of their 52-week high — buyers firmly in control, no overhead resistance.",
+      thesis: "New highs beget new highs. Names within a few percent of their 52-week high. Buyers firmly in control, no overhead resistance.",
       sel: s => s.vs_high != null && s.vs_high > -3, rank: s => s.vs_high },
     { key: "golden", name: "Golden Cross", metric: "3M return", reverse: true,
-      thesis: "A textbook bullish trend change — the 50-day average has just crossed above the 200-day, historically the start of a new uptrend.",
+      thesis: "A textbook bullish trend change. The 50-day average has just crossed above the 200-day, historically the start of a new uptrend.",
       sel: s => s.golden, rank: s => s.r3 },
     { key: "oversold", name: "Oversold Bounce", metric: "RSI", reverse: false,
       thesis: "Mean reversion. Beaten-down names with a low RSI (below 35) that statistically tend to snap back. For contrarians who buy fear.",
       sel: s => s.rsi != null && s.rsi < 35, rank: s => s.rsi },
     { key: "value", name: "Fallen Angels", metric: "% from high", reverse: false,
-      thesis: "Deep-value turnarounds — quality names trading 30-80% below their 52-week high (but not left for dead). Where value investors hunt.",
+      thesis: "Deep-value turnarounds: quality names trading 30-80% below their 52-week high (but not left for dead). Where value investors hunt.",
       sel: s => s.vs_high != null && -80 < s.vs_high && s.vs_high < -30, rank: s => s.vs_high },
     { key: "steady", name: "Steady Compounders", metric: "volatility", reverse: false,
-      thesis: "Low-drama uptrends. Above the 200-day, below-average volatility, but still gaining — the sleep-at-night winners that grind higher.",
+      thesis: "Low-drama uptrends. Above the 200-day, below-average volatility, but still gaining. The sleep-at-night winners that grind higher.",
       sel: s => s.above200 && (s.vol != null && s.vol >= 12 && s.vol < 32) && (s.r6 || 0) > 8, rank: s => s.vol },
   ];
   function fmtMcap(v) {
@@ -5127,7 +5115,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       return `<section class="data-section"><div class="lead-hero"><div class="lead-hero-copy">
         <div class="lead-eyebrow">Technical screener</div><h1 class="lead-h1">Screen the<br>market</h1>
         <p class="lead-tagline">Mid-cap and larger US stocks, filtered by investment philosophy.</p></div></div>
-        <div class="empty-note">The screener is still scanning the market — it appears after the next full data run.</div></section>`;
+        <div class="empty-note">The screener is still scanning the market. It appears after the next full data run.</div></section>`;
 
     const isCustom = screenPhilosophy === "custom";
     const active = SCREENS.find(p => p.key === screenPhilosophy) || SCREENS[0];
@@ -5211,16 +5199,16 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
         <div class="lead-hero-copy">
           <div class="lead-eyebrow">Technical screener · ${(scr.universe || 0).toLocaleString()} mid-cap+ stocks</div>
           <h1 class="lead-h1">Screen<br>the market</h1>
-          <p class="lead-tagline">Every mid-cap+ US stock, filtered by investment philosophy — cross-referenced with what <b style="color:var(--accent)">Congress is buying</b> and how <b>Wall Street</b> rates it. Pick a screen, layer on filters, sort any column.</p>
+          <p class="lead-tagline">Every mid-cap+ US stock, filtered by investment philosophy and cross-referenced with what <b style="color:var(--accent)">Congress is buying</b> and how <b>Wall Street</b> rates it. Pick a screen, layer on filters, sort any column.</p>
         </div>
         ${(() => {
           const N = stocks.length || 1;
           const pct = n => Math.round(n / N * 100);
           const meter = (lbl, n, color) => `<div class="brd-row"><span class="brd-lbl">${lbl}</span><span class="brd-bar"><span style="width:${pct(n)}%;background:${color}"></span></span><span class="brd-val">${pct(n)}%</span></div>`;
           const up = stocks.filter(s => s.above200).length, upPct = pct(up);
-          const verdict = upPct >= 60 ? "Broad participation — most of the market is working."
-            : upPct >= 40 ? "Mixed tape — leadership is narrow."
-            : "Thin breadth — most names are below trend.";
+          const verdict = upPct >= 60 ? "Broad participation. Most of the market is working."
+            : upPct >= 40 ? "Mixed tape. Leadership is narrow."
+            : "Thin breadth. Most names are below trend.";
           return `<div class="breadth-card">
             <div class="bc-lead">
               <span class="bc-n" style="color:${upPct >= 60 ? "var(--good)" : upPct >= 40 ? "var(--warn)" : "var(--bad)"}">${upPct}%</span>
@@ -5339,7 +5327,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
         <div class="lead-hero-copy">
           <div class="lead-eyebrow">Stock intelligence · ${all.length.toLocaleString()} tickers</div>
           <h1 class="lead-h1">The smart-money<br>stock board</h1>
-          <p class="lead-tagline">Every stock Congress touches, ranked by a <b>Smart Money Score</b> that weights what matters — how many members are buying, <b>how skilled</b> those buyers are (their alpha), <b>how the buys have done since</b> disclosure, and whether corporate insiders, analysts and the trend agree. Volume alone is noise; this is signal.</p>
+          <p class="lead-tagline">Every stock Congress touches, ranked by a <b>Smart Money Score</b> that weights what matters: how many members are buying, <b>how skilled</b> those buyers are (their alpha), <b>how the buys have done since</b> disclosure, and whether corporate insiders, analysts and the trend agree. Volume alone is noise; this is signal.</p>
         </div>
         ${heroSpotlight("Top smart-money stocks", "scored 0–100", spot, foot)}
       </div>
@@ -5355,7 +5343,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
         ? `<button class="show-more-btn" id="signalsMore">Show ${Math.min(SIGNALS_PAGE, count - shown.length)} more · ${count.toLocaleString()} match${count === 1 ? "" : "es"}</button>`
         : count ? `<div class="scr-count">${count.toLocaleString()} stock${count === 1 ? "" : "s"}</div>` : ""}
       <div class="hero-note"><b>Buyer α</b> = the average confidence-adjusted alpha of the members buying it (skill of the money). <b>Since disclosed</b> = average excess return vs the S&P of those buys since they were disclosed (realized, backward-looking). Rules-based, not advice.</div>
-      <details class="ins-sells-wrap"><summary>Full disclosure feed — every congressional trade, newest first (${trades.length.toLocaleString()})</summary>${feedHtml}</details>
+      <details class="ins-sells-wrap"><summary>Full disclosure feed &middot; every congressional trade, newest first (${trades.length.toLocaleString()})</summary>${feedHtml}</details>
     </section>`;
   }
 
@@ -5461,8 +5449,8 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       <div class="home-head"><div>
         <h2 class="home-title">${useFiled ? "What you could have followed." : "What they actually traded."}</h2>
         <p class="home-sub">${useFiled
-          ? `Buying each of these ${mem.length} members' positions at the first close <b>after their filing went public</b> — the earliest a follower could act. ${R.n_beating_filed != null ? R.n_beating_filed : R.n_beating} of ${R.n_ranked} scored members stay ahead of the S&amp;P on that basis.`
-          : `The same trades measured from the day each member dealt — a price <b>nobody outside Congress could get</b>. ${R.n_beating} of ${R.n_ranked} are ahead of the S&amp;P this way.`}</p>
+          ? `Buying each of these ${mem.length} members' positions at the first close <b>after their filing went public</b>, the earliest a follower could act. ${R.n_beating_filed != null ? R.n_beating_filed : R.n_beating} of ${R.n_ranked} scored members stay ahead of the S&amp;P on that basis.`
+          : `The same trades measured from the day each member dealt, a price <b>nobody outside Congress could get</b>. ${R.n_beating} of ${R.n_ranked} are ahead of the S&amp;P this way.`}</p>
       </div>
       <div class="race-toggle" role="group" aria-label="Chart basis">
         <button class="rt-btn ${useFiled ? "active" : ""}" data-race="filed">As disclosed</button>
@@ -5494,11 +5482,11 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
                 ${mem.map(m => row(esc(cleanMemberName(m.member)), m.final, m[key])).join("")}
               </tbody>
             </table></div>
-            <div class="rr-note">Volatility is annualised from daily moves; return per unit of risk is the curve's return divided by that, with no risk-free rate — read it only against the S&amp;P row. A line that finishes higher on a much rougher ride has not necessarily done better.</div>
+            <div class="rr-note">Volatility is annualised from daily moves; return per unit of risk is the curve's return divided by that, with no risk-free rate, so read it only against the S&amp;P row. A line that finishes higher on a much rougher ride has not necessarily done better.</div>
           </div>`;
         })()}
       </div>
-      <div class="race-foot">Each line follows that member's buys equal-weighted, held while their net position stays positive — the same method for everyone. <b>As&nbsp;disclosed</b> opens each position at the first close after the filing; <b>as&nbsp;traded</b> opens it on the member's own dealing date, which is not a price the public could get. Flip between them to see how much of the run happens inside the blackout. Not investment advice.</div>
+      <div class="race-foot">Each line follows that member's buys equal-weighted, held while their net position stays positive, the same method for everyone. <b>As&nbsp;disclosed</b> opens each position at the first close after the filing; <b>as&nbsp;traded</b> opens it on the member's own dealing date, which is not a price the public could get. Flip between them to see how much of the run happens inside the blackout. Not investment advice.</div>
     </div>`;
   }
   function niceStep(raw) {
@@ -5552,11 +5540,11 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       : `Follow the <em>smart money</em>.`;
     const heroLede = trails
       ? `Everyone says to follow congressional stock trades. Scored against the S&amp;P from the day each one
-         became public${fLag != null ? ` — a median of <b>${fLag} days</b> after the fact —` : ","} the average buy
+         became public${fLag != null ? `, a median of <b>${fLag} days</b> after the fact,` : ","} the average buy
          <b>trails the index by ${Math.abs(fMean).toFixed(1)} points</b>. Here is the evidence, the handful who
          genuinely beat it, and every other signal worth watching.`
       : `Congressional trades, corporate insiders, Wall&nbsp;Street analysts and the retail crowd. Every signal
-         that moves ahead of the market — in one place.`;
+         that moves ahead of the market, in one place.`;
 
     return `
       <section class="term-hero reveal">
@@ -5593,7 +5581,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       ${renderRealityCheck()}
 
       <div class="home-section reveal">
-        ${head("Who is actually ahead", "Ranked by alpha — return above the S&amp;P over the same holding period, with the implementable figure beside it.", "politicians", "Full leaderboard")}
+        ${head("Who is actually ahead", "Ranked by alpha: return above the S&amp;P over the same holding period, with the implementable figure beside it.", "politicians", "Full leaderboard")}
         <div class="podium podium-3">${podium.map((m, i) => renderPodium(m, i)).join("")}</div>
         <div class="lead-list" style="margin-top:16px">${(mx => members.slice(3, 8).map((m, i) => renderLeaderRow(m, i + 4, mx)).join(""))(Math.max(1, ...members.map(m => Math.abs(m.alpha_adj || 0))))}</div>
       </div>
@@ -5639,7 +5627,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     const sig = t => t != null && Math.abs(t) > 2;
     const verdict = fd.mean > 0
       ? `Across every scoreable buy, following Congress on disclosure would have <b style="color:var(--good)">beaten</b> the S&amp;P by ${fd.mean}% on average.`
-      : `Across every scoreable buy, following Congress on disclosure would have <b style="color:var(--bad)">trailed</b> the S&amp;P by ${Math.abs(fd.mean)}% on average${sig(fd.t) ? " — a gap too consistent to be chance" : ""}.`;
+      : `Across every scoreable buy, following Congress on disclosure would have <b style="color:var(--bad)">trailed</b> the S&amp;P by ${Math.abs(fd.mean)}% on average${sig(fd.t) ? ", a gap too consistent to be chance" : ""}.`;
     const bar = (label, v, t, note) => {
       const col = v >= 0 ? "var(--good)" : "var(--bad)";
       return `<div class="rc-row">
@@ -5660,14 +5648,14 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     return `<div class="home-section reveal band">
       <div class="home-head"><div>
         <h2 class="home-title">Could you actually have traded this?</h2>
-        <p class="home-sub">Every ranking on this site — and on every site like it — measures returns from the day a member dealt. The public does not see that filing for a median of <b>${L.lag_median} days</b>. So we measure it the other way too: from the first close after the filing became public.</p>
+        <p class="home-sub">Every ranking on this site, and on every site like it, measures returns from the day a member dealt. The public does not see that filing for a median of <b>${L.lag_median} days</b>. So we measure it the other way too: from the first close after the filing became public.</p>
       </div></div>
 
       <div class="rc-grid">
         <div class="rc-card">
           <div class="rc-head">Average excess return vs the S&amp;P, per buy</div>
-          ${bar("As traded", td.mean, td.t, "from the member's own dealing date — unobservable")}
-          ${bar("As disclosed", fd.mean, fd.t, "from the first close after the filing — implementable")}
+          ${bar("As traded", td.mean, td.t, "from the member's own dealing date &middot; unobservable")}
+          ${bar("As disclosed", fd.mean, fd.t, "from the first close after the filing &middot; implementable")}
           <div class="rc-note">${verdict} Dollar-weighted the figures are ${L.dw_trade > 0 ? "+" : ""}${L.dw_trade}% and ${L.dw_filed > 0 ? "+" : ""}${L.dw_filed}%. Based on ${L.n_trades.toLocaleString()} priced purchases.</div>
         </div>
 
@@ -5676,7 +5664,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
           <div class="rc-stat"><b>${L.tstat_strong}</b><i>of ${L.tstat_tested} members clear |t|&nbsp;&gt;&nbsp;2 on their implementable record</i></div>
           <div class="rc-stat"><b class="dim">${L.tstat_expected_by_chance}</b><i>would clear it on luck alone, testing that many people</i></div>
           <div class="rc-stat"><b>${L.members_positive_filed}</b><i>of ${L.members_scored} keep a positive edge once the lag is priced in (${L.members_positive_trade} before it)</i></div>
-          <div class="rc-note">Each member is tested on one observation per distinct ticker, not per trade — buying the same stock ten times is one idea, not ten. Holding periods still overlap and all end today, so treat |t|&nbsp;&gt;&nbsp;2 as worth a look, not as proof.</div>
+          <div class="rc-note">Each member is tested on one observation per distinct ticker, not per trade. Buying the same stock ten times is one idea, not ten. Holding periods still overlap and all end today, so a |t| above 2 is a reason to look closer, nothing more.</div>
         </div>
       </div>
 
@@ -5696,7 +5684,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
             <div class="rc-bn"><b class="${D.sell_mean >= 0 ? "up" : "down"}">${D.sell_mean > 0 ? "+" : ""}${Number(D.sell_mean).toFixed(2)}%</b><i>what they sold<br><span>${D.sell_n.toLocaleString()} sales</span></i></div>
             <div class="rc-banner-verdict">
               <b class="${backwards ? "down" : sig ? "up" : ""}">${!sig ? "No measurable difference" : backwards ? "Backwards" : "A real edge"}</b>
-              <p>Both measured the same way, from the filing date. A stock-picker's buys should beat the things they chose to get rid of; here the gap is ${D.gap > 0 ? "+" : ""}${D.gap} points${!sig ? `, well inside noise (t&nbsp;=&nbsp;${D.t})` : backwards ? `, and it points the wrong way: what they sold went on to beat what they bought, outside noise (t&nbsp;=&nbsp;${D.t})` : `, which is a real edge (t&nbsp;=&nbsp;${D.t})`}.${pm ? ` Repeated inside each member, ${pm.positive} of ${pm.n} come out positive${Math.abs(pm.positive / pm.n - 0.5) < 0.1 ? " — a coin flip" : ""}.` : ""}</p>
+              <p>Both measured the same way, from the filing date. A stock-picker's buys should beat the things they chose to get rid of; here the gap is ${D.gap > 0 ? "+" : ""}${D.gap} points${!sig ? `, well inside noise (t&nbsp;=&nbsp;${D.t})` : backwards ? `, and it points the wrong way: what they sold went on to beat what they bought, outside noise (t&nbsp;=&nbsp;${D.t})` : `, which is a real edge (t&nbsp;=&nbsp;${D.t})`}.${pm ? ` Repeated inside each member, ${pm.positive} of ${pm.n} come out positive${Math.abs(pm.positive / pm.n - 0.5) < 0.1 ? ", a coin flip" : ""}.` : ""}</p>
             </div>
           </div>
         </div>`;
@@ -5736,7 +5724,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       </div>`;
     };
     return `<div class="conv-head">
-        <div>${lead ? `<div class="conv-eyebrow">Overview${DATA.congress ? ` · ${DATA.congress}th Congress` : ""}</div>` : ""}<${lead ? "h1" : "h2"} class="conv-title">Conviction signals</${lead ? "h1" : "h2"}><p class="conv-sub">Where independent smart money agrees — stocks that <b style="color:var(--accent)">Congress</b> is buying, <b style="color:var(--ind)">corporate insiders</b> are buying, and the <b style="color:var(--good)">trend</b> confirms. Two or more aligned is the strongest tell on the site.</p></div>
+        <div>${lead ? `<div class="conv-eyebrow">Overview${DATA.congress ? ` · ${DATA.congress}th Congress` : ""}</div>` : ""}<${lead ? "h1" : "h2"} class="conv-title">Conviction signals</${lead ? "h1" : "h2"}><p class="conv-sub">Where independent smart money agrees: stocks that <b style="color:var(--accent)">Congress</b> is buying, <b style="color:var(--ind)">corporate insiders</b> are buying, and the <b style="color:var(--good)">trend</b> confirms. Two or more aligned is the strongest tell on the site.</p></div>
         <div class="conv-badge"><b>${cv.multi_signal}</b><i>stocks · 2+ signals</i></div>
       </div>
       <div class="conv-grid">${cv.stocks.slice(0, 9).map(card).join("")}</div>`;
@@ -5744,7 +5732,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
 
   function renderOverviewView() {
     const o = DATA.overview;
-    if (!o) return `<div class="empty-note">Overview data not available in this build of data.json yet — it appears after the next data refresh.</div>`;
+    if (!o) return `<div class="empty-note">Overview data not available in this build of data.json yet. It appears after the next data refresh.</div>`;
     const tile = (v, l, sub) => `<div class="kpi-tile"><div class="kpi-value">${v}</div><div class="kpi-label">${l}</div>${sub ? `<div class="kpi-sub">${sub}</div>` : ""}</div>`;
     const kpis = `<div class="kpi-grid">
       ${tile(fmtMoney(o.total_value), "Est. disclosed volume", `${o.total_trades} trades`)}
@@ -5758,12 +5746,12 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     const pTotal = (pv.D || 0) + (pv.R || 0) + (pv.I || 0) || 1;
     const balance = `<div class="over-grid">
       <div class="highlight-card">
-        <div class="hc-label">Buy / sell balance — dollar-weighted</div>
+        <div class="hc-label">Buy / sell balance &middot; dollar-weighted</div>
         <div class="hc-row"><span class="buys">${fmtMoney(o.buy_value)} bought</span><span class="sells">${fmtMoney(o.sell_value)} sold</span></div>
         <div class="split-bar" style="height:10px;margin-top:8px;"><i style="width:${balancePct}%;background:var(--good)"></i><i style="width:${100 - balancePct}%;background:var(--bad)"></i></div>
       </div>
       <div class="highlight-card">
-        <div class="hc-label">Trading by party — dollar-weighted</div>
+        <div class="hc-label">Trading by party &middot; dollar-weighted</div>
         <div class="hc-row"><span style="color:var(--dem)">${fmtMoney(pv.D)} Democrats</span><span style="color:var(--rep)">${fmtMoney(pv.R)} Republicans</span></div>
         <div class="split-bar" style="height:10px;margin-top:8px;"><i style="width:${((pv.D || 0) / pTotal) * 100}%;background:var(--dem)"></i><i style="width:${((pv.R || 0) / pTotal) * 100}%;background:var(--rep)"></i>${pv.I ? `<i style="width:${(pv.I / pTotal) * 100}%;background:var(--ind)"></i>` : ""}</div>
       </div>
@@ -5795,7 +5783,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
         <div class="highlight-card"><div class="hc-label">Biggest disclosed trades</div>${feed(o.biggest_trades, true)}</div>
         <div class="highlight-card"><div class="hc-label">Latest disclosures</div>${feed(o.latest_trades, true)}</div>
       </div>
-      <div class="section-head" style="margin-top:8px;"><span class="section-title">Sectors of the economy</span><span class="section-count">tile size = number of disclosed trades · color = disclosed-buy return — tap any sector</span></div>
+      <div class="section-head" style="margin-top:8px;"><span class="section-title">Sectors of the economy</span><span class="section-count">tile size = number of disclosed trades · color = disclosed-buy return &middot; tap any sector</span></div>
       <div class="treemap-wrap"><div class="treemap" id="sectorMap"></div>
         <div class="treemap-legend"><span class="tl-item"><span class="tl-swatch" style="background:rgba(248,113,113,0.6)"></span>Buys down</span><span class="tl-item"><span class="tl-swatch" style="background:rgba(120,120,132,0.25)"></span>Flat</span><span class="tl-item"><span class="tl-swatch" style="background:rgba(74,222,128,0.6)"></span>Buys up</span></div>
       </div>
@@ -5808,8 +5796,8 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     if (!t) return "";
     if (!t.has_history) {
       return `<div class="chart-panel" style="margin-top:6px;">
-        <div class="chart-title">Momentum — building history <span style="color:var(--accent)">●</span></div>
-        <div class="chart-sub">Tracking started ${t.days_tracked} day${t.days_tracked === 1 ? "" : "s"} ago. Week-over-week movers — which stocks are gaining congressional buyers — appear here once a few days of history accumulate.</div>
+        <div class="chart-title">Momentum &middot; building history <span style="color:var(--accent)">●</span></div>
+        <div class="chart-sub">Tracking started ${t.days_tracked} day${t.days_tracked === 1 ? "" : "s"} ago. Week-over-week movers (which stocks are gaining congressional buyers) appear here once a few days of history accumulate.</div>
       </div>`;
     }
     const col = (label, sub, rows, kind) => rows.length ? `<div class="unusual-card">
@@ -5855,7 +5843,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     };
     const bipartisanCol = (u.bipartisan && u.bipartisan.length) ? `<div class="unusual-card">
         <div class="uc-label">Bipartisan interest</div>
-        <div class="uc-sub">Traded by both parties — cross-aisle attention</div>
+        <div class="uc-sub">Traded by both parties &middot; cross-aisle attention</div>
         ${u.bipartisan.map(s => `<div class="uc-row">
           <span class="uc-tk clickable-ticker" data-ticker="${esc(s.ticker)}">${esc(s.ticker)}${partyDots(s.parties)}</span>
           <span class="uc-meta">${s.member_count} members · ${fmtMoney(s.total_value)}</span>
@@ -6177,7 +6165,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     el.querySelectorAll("[data-msort]").forEach(btn => btn.addEventListener("click", () => {
       memberSort = btn.dataset.msort; membersShown = MEMBERS_PAGE; renderContent();
     }));
-    // screener philosophy tabs — switching a preset resets manual sort + paging
+    // screener philosophy tabs: switching a preset resets manual sort + paging
     el.querySelectorAll("[data-phil]").forEach(btn => btn.addEventListener("click", () => {
       screenPhilosophy = btn.dataset.phil; screenSort = { key: null, dir: -1 }; screenerShown = SCREENER_PAGE; renderContent();
     }));
