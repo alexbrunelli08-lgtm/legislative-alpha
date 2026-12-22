@@ -2113,6 +2113,166 @@
     .ln-mod-n { padding-top: 0; }
   }
 
+  /* =====================================================================
+     INSTRUMENT  --  pacing and finish
+     ---------------------------------------------------------------------
+     The terminal layer above settled the vocabulary: square, monospaced,
+     ruled, colour only on data. What it never touched was rhythm. Sections
+     still carried the padding they were born with under the old landing-page
+     look -- 116px top and bottom, so 230px of empty black at every seam, a
+     quarter of a laptop screen with nothing in it, eight times down the page.
+     Meanwhile the browser was still drawing its own scrollbar and its own
+     blue selection over the top of a true-black instrument.
+
+     This layer tightens the spacing, takes back the two pieces of chrome the
+     OS was still drawing, and adds the marks an instrument actually has:
+     numbered chapters, registration ticks at the limits of each data panel,
+     a scroll-depth line, and a cursor mark on the row being read.
+     ===================================================================== */
+
+  /* ---- 1. The OS stops drawing over the design -------------------------
+     Default selection is #3297FD and the default scrollbar is a light grey
+     slab. Both are the loudest non-terminal objects left on the page. */
+
+  ::selection { background: rgba(232,197,131,0.30); color: #FFFFFF; text-shadow: none; }
+
+  html { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.17) #000000; }
+  ::-webkit-scrollbar { width: 11px; height: 11px; }
+  ::-webkit-scrollbar-track { background: #000000; box-shadow: inset 1px 0 0 var(--line-soft); }
+  ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border: 3px solid #000000; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.30); }
+  ::-webkit-scrollbar-corner { background: #000000; }
+  input, textarea { caret-color: var(--accent); }
+
+  /* ---- 2. Line breaks stop falling wherever the measure runs out ------- */
+
+  .th-h1, .home-title, .conv-title, .ap-h1, .ap-h2, .ap-h3, .lead-h1, .ln-mod-h {
+    text-wrap: balance;
+  }
+  .th-lede, .home-sub, .conv-sub, .ab-bio p, .ln-mod-body p, .legal-body p, .race-foot {
+    text-wrap: pretty;
+  }
+
+  /* ---- 3. Entrance: a readout settling, not a slide --------------------
+     0.95s and 34px was a marketing swoop, and it cost something real: on a
+     phone the first screen spends a visible beat looking blank. */
+
+  .reveal { transform: translateY(10px); transition: opacity .34s linear, transform .34s var(--ease); }
+
+  /* ---- 4. Section rhythm ----------------------------------------------
+     Halved. A rule and 60px of air separates two chapters perfectly well;
+     230px just makes the reader scroll past nothing. */
+
+  .home-section { padding: clamp(44px, 4.4vw, 68px) 0; }
+  .home-section:last-child { padding-bottom: clamp(54px, 5vw, 80px); }
+
+  /* The conviction chapter is the one section built on .conv-head, and it
+     never got the rule every other chapter opens with. */
+  .conv-head { padding-top: 16px; border-top: 1px solid var(--line); }
+
+  /* ---- 5. Numbered chapters -------------------------------------------
+     A research note numbers its sections. The figure sits on the rule it
+     interrupts, the way a dimension label sits on a drawing.
+
+     Scoped to Home: Stocks and Insiders each carry a single .home-section,
+     and a lone "01" on those pages would be numbering nothing. */
+
+  #content { counter-reset: chapter; }
+  .home-section { counter-increment: chapter; }
+  body[data-view="home"] .home-head, body[data-view="home"] .conv-head { position: relative; }
+  body[data-view="home"] .home-head::before,
+  body[data-view="home"] .conv-head::before {
+    content: counter(chapter, decimal-leading-zero);
+    position: absolute; left: 0; top: -6px;
+    padding-right: 13px; background: var(--bg);
+    font-size: 10.5px; font-weight: 700; letter-spacing: 0.16em; line-height: 1;
+    color: var(--accent);
+  }
+  /* .band-soft paints #070708 behind its section from a hardcoded value the
+     terminal layer never neutralised, so the cut has to match it there. */
+  body[data-view="home"] .band-soft .home-head::before,
+  body[data-view="home"] .band-soft .conv-head::before { background: #070708; }
+
+  /* The rail is the same list of chapters, so it carries the same numbers. */
+  .rail-inner { counter-reset: rail; }
+  .rail-item { counter-increment: rail; }
+  .rail-item span::before { content: counter(rail, decimal-leading-zero) "  "; color: var(--text-faint); }
+  .rail-item.on span::before { color: var(--accent); }
+
+  /* ---- 6. Registration ticks ------------------------------------------
+     Gold at the four corners of the readout: the mark an instrument puts at
+     the limits of what it is reading. Two pseudo-elements, two corners each,
+     drawn as left/right borders on a 7px strip.
+
+     This belongs on the hero panel and not on the tables, which are
+     overflow-x scrollers -- an absolutely positioned child of one is clipped
+     at the edges and then slides away with the columns. */
+
+  .th-readout { position: relative; }
+  .th-readout::before, .th-readout::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 7px;
+    border-left: 1px solid var(--accent); border-right: 1px solid var(--accent);
+    pointer-events: none;
+  }
+  .th-readout::before { top: -1px; }
+  .th-readout::after { bottom: -1px; }
+
+  /* ---- 7. The row being read is marked, not just lit -------------------
+     inset box-shadow rather than a pseudo-element: first cells across this
+     site already carry ranks, tickers and portraits, and some of those will
+     want a ::before of their own later. */
+
+  .data-table tbody tr:hover td:first-child { box-shadow: inset 2px 0 0 var(--accent); }
+
+  /* ---- 8. Scroll depth -------------------------------------------------
+     How far through the document you are, drawn on the rule the topbar
+     already has. Width comes from --scroll-depth, set on scroll. */
+
+  .topbar::after {
+    content: ""; position: absolute; left: 0; bottom: -1px; height: 1px;
+    width: var(--scroll-depth, 0%); background: var(--accent);
+    pointer-events: none;
+  }
+
+  /* ---- 9. The method note is a footnote, not a pull quote --------------
+     It was the one centred block of prose left on a page that is otherwise
+     ranged left throughout, which read as an accident rather than emphasis. */
+
+  .race-foot {
+    text-align: left; margin-inline: 0; max-width: 88ch;
+    padding-top: 13px; border-top: 1px solid var(--line-soft);
+  }
+
+  /* ---- 10. Wide tables admit that they continue ------------------------
+     On a phone these scroll sideways with no affordance at all: a column is
+     cut off mid-word at the edge and nothing says there is more. Two pairs
+     of gradients do it without script -- the opaque pair is attached `local`
+     so it travels with the columns, the soft pair is attached `scroll` so it
+     stays pinned to the frame. At rest the travelling pair parks on top of
+     the pinned pair and hides it, so an edge lights only on a side that
+     still has something behind it.
+
+     Neutral rather than gold on purpose: on this site gold means a value,
+     and which way a table can scroll is not a finding. */
+
+  .data-table-wrap {
+    background:
+      linear-gradient(to right, #000000 38%, rgba(0,0,0,0)) left center / 30px 100% no-repeat local,
+      linear-gradient(to left,  #000000 38%, rgba(0,0,0,0)) right center / 30px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgba(255,255,255,0.22), rgba(255,255,255,0)) left center / 13px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgba(255,255,255,0.22), rgba(255,255,255,0)) right center / 13px 100% no-repeat scroll
+      !important;
+  }
+
+  /* The sheet already honours reduced motion up at the .reveal declaration,
+     but that rule is ~5500 lines above this one and section 3 here restates
+     transform and transition at equal specificity -- which would quietly
+     hand the offset and the fade back to the people who asked for neither.
+     Restated last so the guarantee survives. */
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .topbar::after { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -2251,7 +2411,7 @@
   // Build tag -- bump on every index.html change. GitHub Pages caches HTML for
   // 10 min, so returning visitors can get stuck on an old UI; this checks for a
   // newer build in the background and reloads once (cache-busted) when found.
-  const BUILD_ID = "2026-12-01-voice";
+  const BUILD_ID = "2026-12-22-instrument";
   (function checkForUpdate() {
     if (/[?&]v=/.test(location.search)) return;  // this load is already cache-busted
     fetch("index.html", { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(html => {
@@ -2789,6 +2949,7 @@
 
   function renderViewTabs() {
     document.querySelectorAll(".view-tab").forEach(b => b.classList.toggle("active", b.dataset.view === activeView));
+    document.body.dataset.view = activeView;
     // legal pages sit outside the tab bar; hide the per-view filter chrome there
     document.querySelectorAll(".filter-row, .methodology").forEach(e => { e.hidden = LEGAL_VIEWS.has(activeView); });
     document.getElementById("viewHint").textContent = VIEW_HINTS[activeView] || "";
@@ -6321,6 +6482,27 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
       });
     }, 1600);
   }
+  /* How far through the document the reader is, painted on the hairline the
+     topbar already draws. Coalesced into one rAF so a fast wheel cannot queue
+     a hundred style writes, and read fresh each frame because a view switch
+     changes scrollHeight without firing resize. */
+  let _depthQueued = false;
+  function paintScrollDepth() {
+    _depthQueued = false;
+    const root = document.documentElement;
+    const span = root.scrollHeight - window.innerHeight;
+    const pct = span > 0 ? Math.min(100, Math.max(0, (window.scrollY / span) * 100)) : 0;
+    root.style.setProperty("--scroll-depth", pct.toFixed(2) + "%");
+  }
+  function queueScrollDepth() {
+    if (_depthQueued) return;
+    _depthQueued = true;
+    requestAnimationFrame(paintScrollDepth);
+  }
+  window.addEventListener("scroll", queueScrollDepth, { passive: true });
+  window.addEventListener("resize", queueScrollDepth, { passive: true });
+  paintScrollDepth();
+
   let _tmResize = null;
   window.addEventListener("resize", () => { clearTimeout(_tmResize); _tmResize = setTimeout(fillTreemaps, 150); });
 
@@ -6333,6 +6515,7 @@ The crowd: ${s.bull_pct}% bullish across ${s.buzz} messages</title></circle>`;
     document.querySelector(".filter-row").style.display = showFilter ? "" : "none";
     const q = document.getElementById("searchBox").value.trim();
     if (q.length >= 2) runSearch(q); else renderContent();
+    queueScrollDepth();
   }
 
   document.getElementById("viewTabs").addEventListener("click", (e) => {
